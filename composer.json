@@ -22,6 +22,7 @@
         "psr/clock": "^1.0"
     },
     "require-dev": {
+        "behat/gherkin": "<4.13",
         "lucatume/wp-browser": "^3.1",
         "lucatume/function-mocker-le": "^1.0",
         "codeception/module-asserts": "^1.0",

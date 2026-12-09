@@ -10,6 +10,16 @@ trait ExpirationTestTrait
     abstract public function makeInstance(): ExpirationInterface;
 
     /**
+     * The seconds of the next calendar year, 366 when it contains the 29th of February.
+     */
+    private static function oneYearInSeconds(): int
+    {
+        $now = new \DateTimeImmutable();
+
+        return $now->modify('+1 year')->getTimestamp() - $now->getTimestamp();
+    }
+
+    /**
      * @test
      */
     public function testExpiresIsValid()
@@ -22,7 +32,7 @@ trait ExpirationTestTrait
     {
         yield 'Null'    => [
             null,
-            ExpirationInterface::YEAR_IN_SECONDS,
+            self::oneYearInSeconds(),
             true,
         ];
 
@@ -64,13 +74,13 @@ trait ExpirationTestTrait
 
         yield 'DateInterval'    => [
             new \DateInterval('P1Y'),
-            ExpirationInterface::YEAR_IN_SECONDS,
+            self::oneYearInSeconds(),
             true,
         ];
 
         yield 'DateInterval + 1'    => [
             new \DateInterval('P1Y1D'),
-            ExpirationInterface::YEAR_IN_SECONDS + 86400,
+            self::oneYearInSeconds() + 86400,
             true,
         ];
 
@@ -100,13 +110,13 @@ trait ExpirationTestTrait
     {
         yield 'Null'    => [
             null,
-            ExpirationInterface::YEAR_IN_SECONDS,
+            self::oneYearInSeconds(),
             true,
         ];
 
         yield '1 year'  => [
             'now +1 year',
-            ExpirationInterface::YEAR_IN_SECONDS,
+            self::oneYearInSeconds(),
             true,
         ];
 
