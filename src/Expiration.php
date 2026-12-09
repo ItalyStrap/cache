@@ -15,7 +15,7 @@ class Expiration implements ExpirationInterface
     private ClockInterface $clock;
     private ?\DateTimeInterface $dateTime;
 
-    public function __construct(ClockInterface $clock = null)
+    public function __construct(?ClockInterface $clock = null)
     {
         $this->clock = $clock ?? new class implements ClockInterface {
             public function now(): DateTimeImmutable
