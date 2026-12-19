@@ -1,0 +1,7 @@
+* text eol=lf
+
+*.php diff=php
+
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/bone.* export-ignore

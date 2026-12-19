@@ -1,11 +1,11 @@
 # ItalyStrap Cache API
 
-[![Build status](https://github.com/ItalyStrap/cache/actions/workflows/test.yml/badge.svg)](https://github.com/ItalyStrap/cache/actions/workflows/test.yml?query=workflow%3Atest)
 [![Latest Stable Version](https://img.shields.io/packagist/v/italystrap/cache.svg)](https://packagist.org/packages/italystrap/cache)
 [![Total Downloads](https://img.shields.io/packagist/dt/italystrap/cache.svg)](https://packagist.org/packages/italystrap/cache)
 [![Latest Unstable Version](https://img.shields.io/packagist/vpre/italystrap/cache.svg)](https://packagist.org/packages/italystrap/cache)
-[![License](https://img.shields.io/packagist/l/italystrap/cache.svg)](https://packagist.org/packages/italystrap/cache)
 ![PHP from Packagist](https://img.shields.io/packagist/php-v/italystrap/cache)
+[![License](https://img.shields.io/packagist/l/italystrap/cache.svg)](https://packagist.org/packages/italystrap/cache)
+[![Build status](https://github.com/ItalyStrap/cache/actions/workflows/test.yml/badge.svg)](https://github.com/ItalyStrap/cache/actions/workflows/test.yml?query=workflow%3Atest)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2FItalyStrap%2Fcache%2Fmaster)](https://dashboard.stryker-mutator.io/reports/github.com/ItalyStrap/cache/master)
 
 PSR-16 & PSR-6 Cache implementations for WordPress transient and cache the OOP way
@@ -15,8 +15,9 @@ PSR-16 & PSR-6 Cache implementations for WordPress transient and cache the OOP w
 ## Table Of Contents
 
 * [Installation](#installation)
+* [Why this package?](#why-this-package)
 * [Basic Usage](#basic-usage)
-* [Advanced Usage](#advanced-usage)
+* [Other examples](#other-examples)
 * [Contributing](#contributing)
 * [License](#license)
 * [Credits](#credits)

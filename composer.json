@@ -1,7 +1,15 @@
 {
     "name": "italystrap/cache",
     "description": "Simple PSR-16 cache implementations for WordPress transient the OOP way",
-    "keywords": ["psr", "psr-16", "psr-6", "cache", "WordPress", "transient", "transients"],
+    "keywords": [
+        "psr",
+        "psr-16",
+        "psr-6",
+        "cache",
+        "WordPress",
+        "transient",
+        "transients"
+    ],
     "type": "library",
     "license": "MIT",
     "authors": [
@@ -13,8 +21,9 @@
         }
     ],
     "minimum-stability": "dev",
+    "prefer-stable": true,
     "require": {
-        "php" : ">=7.4",
+        "php": ">=7.4",
         "italystrap/storage": "^1.0",
         "psr/simple-cache": "^1.0",
         "psr/cache": "^1.0",
@@ -30,17 +39,13 @@
         "codeception/module-phpbrowser": "^1.0",
         "phpspec/prophecy-phpunit": "^2.0",
         "cache/integration-tests": "^0.17.0",
-
         "squizlabs/php_codesniffer": "^3.7",
         "phpcompatibility/php-compatibility": "^9.3",
         "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-
         "vimeo/psalm": "^5.6",
         "humanmade/psalm-plugin-wordpress": "^3.0.0-alpha1",
-
         "phpbench/phpbench": "^1.2",
         "phpmetrics/phpmetrics": "^2.8",
-
         "rector/rector": "^0.15.17",
         "infection/infection": "^0.26.6",
         "infection/codeception-adapter": "^0.4.1",
@@ -133,9 +138,9 @@
             "@wpunit"
         ]
     },
-    "support"    : {
-        "issues": "https://github.com/ItalyStrap/common/issues",
-        "source": "https://github.com/ItalyStrap/common"
+    "support": {
+        "issues": "https://github.com/ItalyStrap/cache/issues",
+        "source": "https://github.com/ItalyStrap/cache"
     },
     "config": {
         "allow-plugins": {
